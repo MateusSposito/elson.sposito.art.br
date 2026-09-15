@@ -1,6 +1,6 @@
 /**
  * Componente de Contato e Redes - Mateus Sposito
- * Injeta a seção de contato com YouTube, Instagram, Facebook e Mercado Livre.
+ * Injeta a seção de contato com WhatsApp, YouTube, Instagram, Facebook e Mercado Livre.
  */
 function renderContato() {
     const contatoContainer = document.getElementById('contato-placeholder');
@@ -12,13 +12,17 @@ function renderContato() {
                 <div class="card p-8 md:p-10 text-center">
                     <h2 class="section-title mb-10">Entre em Contato</h2>
                     <p class="text-lg text-gray-700 leading-relaxed mb-8">
-                        Para encomendas personalizadas ou dúvidas, entre em contato diretamente. Se deseja acompanhar o processo de criação ou adquirir uma peça pronta, visite nossos canais abaixo.
+                        Para encomendas personalizadas ou dúvidas, entre em contato diretamente pelo WhatsApp. Se deseja acompanhar o processo de criação ou adquirir uma peça pronta, visite nossos canais abaixo.
                     </p>
                     
-                    <!-- E-MAIL BUTTON -->
+                    <!-- WHATSAPP BUTTON -->
                     <div class="mb-12">
-                        <a href="mailto:elson@elsonsposito.com.br" class="bg-blue-800 hover:bg-blue-900 text-white font-bold py-3 px-10 rounded-full transition-all duration-300 shadow-md inline-block transform hover:-translate-y-1">
-                            Enviar E-mail
+                        <a href="https://wa.me/5516997749164" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold py-3 px-10 rounded-full transition-all duration-300 shadow-md inline-flex items-center justify-center space-x-2 transform hover:-translate-y-1">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-1.157 4.228 4.303-1.129z"/></svg>
+                            <span>Conversar no WhatsApp</span>
                         </a>
                     </div>
 
