@@ -55,7 +55,7 @@ function renderContato() {
                         </a>
 
                         <!-- Mercado Livre -->
-                        <a href="https://www.mercadolivre.com.br/pagina/spositoartbr#from=share_eshop" 
+                        <a href="https://lista.mercadolivre.com.br/_CustId_3092494021" 
                            target="_blank" 
                            class="bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold py-3 px-8 rounded-full transition-all duration-300 shadow-md w-full sm:w-auto transform hover:-translate-y-1">
                              Mercado Livre
